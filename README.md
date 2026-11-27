@@ -1,6 +1,6 @@
 # Hey, I'm Sreecharan 👋
 
-Junior at UC Davis studying CS. I spend most of my time in the cloud infra and DevOps space — writing Terraform modules, building CI/CD pipelines, and making sure things actually stay up.
+Junior at UC Davis studying CS. I spend most of my time in the cloud infra and DevOps space, writing Terraform modules, building CI/CD pipelines, and making sure things actually stay up.
 
 This past summer I led infrastructure and deployment for an enterprise AI gateway at [Data Destination](https://datadestination.io): ECS Fargate, Aurora Postgres, Keycloak, a 17-stage Jenkins pipeline, and a full ARM64/Graviton migration. On the side I'm building **[internjobs.io](https://internjobs.io)** — an internship portal with pgvector + BM25 + Claude re-ranking running on AWS EKS.
 
